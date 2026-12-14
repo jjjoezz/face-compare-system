@@ -1,0 +1,8 @@
+# 人脸比对系统依赖清单 (建议 Python 3.9 ~ 3.12)
+# 国内镜像可加参数: -i https://pypi.tuna.tsinghua.edu.cn/simple
+opencv-python>=4.8.0
+numpy>=1.24.0
+torch>=2.1.0
+torchvision>=0.16.0
+facenet-pytorch>=2.6.0
+PySide6>=6.5.0
